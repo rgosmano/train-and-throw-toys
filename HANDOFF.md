@@ -69,7 +69,7 @@ Economy (sim): zone 2 at 5 min, zone 5 at 8.8 h, all toys ~21 h.
 
 - Money tricks video (2026-11-27): cash packs CashS/M/L (kind "cash", minutes of income, exact amount shown), rare
   "Need cash?" offer after a real failed spend (5 min cooldown), free stay reward (x10 Lucky Throw) on opening the Roblox
-  menu after 3+ min, once per session (`Stay` remote). Product ids still 0: Ren creates them on Roblox.
+  menu after 3+ min, once per session (`Stay` remote). Product ids still 0: Renat creates them on Roblox.
 
 - Area landmarks (2026-11-27, from the map tutorial video): Codex concepts (job K) -> `tools/studio/landmarks.luau` (one
   part-built landmark per area, 2.2x, plateau, alternating sides; `--@include` in build_world). Spinner tag for the windmill
@@ -80,14 +80,14 @@ Economy (sim): zone 2 at 5 min, zone 5 at 8.8 h, all toys ~21 h.
   `Purchased` remote + `Panels.purchased` splash with flying coins. Shop animal previews not yet checked on screen.
 
 ## Next, in order
-1. **Ren:** save the place in Studio (MCP edits only live in the open session).
-2. **Ren:** set Max Players to 6 (6 pens) in Game Settings → Places.
+1. **Renat:** save the place in Studio (MCP edits only live in the open session).
+2. **Renat:** set Max Players to 6 (6 pens) in Game Settings → Places.
 3. ✅ Done 2026-11-25: Codex job D art (14 textures, 25 props, banners, lucky paw, stripes, meter frame) uploaded,
    installed, wired via `tools/wire_art_ids.py`, world rebuilt (SurfaceGuis 1,226 → 30). Job E store art is in
-   `art/marketing/` (icon_512/150 + 4 thumbnails) — **Ren uploads these on the experience page himself.**
-4. **Ren decides:** create the 2 passes + 7 products (roblox-monetization-setup), put ids in Config.
+   `art/marketing/` (icon_512/150 + 4 thumbnails) — **Renat uploads these on the experience page himself.**
+4. **Renat decides:** create the 2 passes + 7 products (roblox-monetization-setup), put ids in Config.
 5. 2-player Local Server test (races, friends bonus, pens, leaderboards) — can't be driven over MCP.
-6. Background music (roblox-audio) — needs Ren's OK to upload.
+6. Background music (roblox-audio) — needs Renat's OK to upload.
 
 ## Known limits
 - Roblox only draws so many SurfaceGuis: letters now use Codex Textures (30 SurfaceGuis left); the client culling in

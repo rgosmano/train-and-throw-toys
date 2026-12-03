@@ -1,6 +1,6 @@
 # Codex job I — a better, more cinematic throw animation (v2)
 
-Original brief (Ren, 2026-11-26): "improve the animations on the throwing make it into a cutscene same thing with the
+Original brief (Renat, 2026-11-26): "improve the animations on the throwing make it into a cutscene same thing with the
 throw". Claude is building the cutscene CAMERA in the game; your job is the BODY animation it will frame.
 
 Read first: `prompts/codex-job-F-throw-animation.md` (rig, axes and export contract — unchanged, follow it exactly),

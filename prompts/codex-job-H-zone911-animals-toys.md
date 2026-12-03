@@ -1,6 +1,6 @@
 # Codex job H — 30 animals for zones 9-11 + 6 toy models
 
-Original brief (Ren, 2026-11-26): "have codex make models for the 15 new toys, 3 more new biomes" — clarified to the
+Original brief (Renat, 2026-11-26): "have codex make models for the 15 new toys, 3 more new biomes" — clarified to the
 6 toys that have no model (3 from the last batch + 3 for the new biomes) and the 30 animals of the 3 new biomes.
 
 Use exactly the same style and pipeline as job G (`prompts/codex-job-G-zone678-animals.md` — read it, and the job A/C

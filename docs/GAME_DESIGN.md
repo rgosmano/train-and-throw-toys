@@ -144,7 +144,7 @@ Old saves migrate (data v2): Huge→Huge, Giant→Colossal, Colossal→Titanic. 
 (zone 5 ≈ 8.7 h).
 
 ## Added from genre videos (2026-11-25)
-Source: three TikToks Ren shared (a map-polish prompt, a same-genre trailer, a same-genre reveal clip). We took the
+Source: three TikToks Renat shared (a map-polish prompt, a same-genre trailer, a same-genre reveal clip). We took the
 mechanics we lacked, built with our own art:
 - **Rarity climb:** after the "???" silhouette, the tier steps up rung by rung (rarity, then size, then mutation) with
   a screen tint, the tier name and its base "1 in N" odds. It only paces the reveal of what the server already

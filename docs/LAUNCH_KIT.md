@@ -1,6 +1,6 @@
 # Launch kit — Train & Throw Toys for Animals
 
-Everything here is a draft for Ren to review and post himself. Nothing has been published.
+Everything here is a draft for Renat to review and post himself. Nothing has been published.
 
 ## Experience page
 
@@ -52,7 +52,7 @@ red Squeaky Ball, toy-block background, no text. Brief for Codex: `prompts/codex
 - [ ] Friends-only private test → fix bounce and bugs; then public-but-unlisted with testers.
 - [ ] Go public when D1 ≥ ~10 % and new players throw within 20 s (the spawn faces the pad, so this should hold).
 
-## Community (only when Ren decides to set it up)
+## Community (only when Renat decides to set it up)
 - Discord is **13+**. Link it only in the experience page Social Links. In game, at most: "Join our Community Server —
   link on the game's page." Never show invites, codes or handles in game.
 - Blueprint: roles (Owner, Mod, Helper, Tester, Member, Muted; mods with 2FA); rules screen; channels #rules

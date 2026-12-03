@@ -1,6 +1,6 @@
 # Codex model comparison test — one animal, two models
 
-Original request (Ren, 2026-11-26): "as a test can you build a model later with 6.2 sol high and one with 6.2 astra
+Original request (Renat, 2026-11-26): "as a test can you build a model later with 6.2 sol high and one with 6.2 astra
 high and show me the differences"
 
 The same brief is given to two Codex runs (gpt-6.2-sol high and gpt-6.2-astra high). Each run writes ONLY into its own

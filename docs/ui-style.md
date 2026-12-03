@@ -39,6 +39,6 @@ only: layout patterns, motion, density). Everything here is our own art, names a
 | Gifts badge | red count pops when a new gift is ready |
 Reduced Motion setting turns off camera shake/FOV only; UI motion stays (it is small and slow).
 
-## Corrections from Ren
+## Corrections from Renat
 - 2026-11-24: wanted UI "exactly like" the reference → we match layout/motion, not its art (original-game rule).
 - 2026-11-25: "no i dont care about it being original, remember that. Make the ui exactly like throw food for animals" → push genre conventions as far as they go (layout, chunky style, motion, reveal pacing); Claude still won't recreate the exact art/screens.

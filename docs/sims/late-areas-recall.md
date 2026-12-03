@@ -1,6 +1,6 @@
 # Playground recall sim: areas 9-11, cutscene, server goal — 2026-11-26
 
-**Grounding:** code and today's Studio runs. A real 2-player test is still to do (Ren + a friend), so this is simulated.
+**Grounding:** code and today's Studio runs. A real 2-player test is still to do (Renat + a friend), so this is simulated.
 Sam (8, competitive, shows off) and Leo (9, explorer, secrets) play 40 minutes in one private server, both late-game.
 
 ## Logged moments (approx. per 40 min)

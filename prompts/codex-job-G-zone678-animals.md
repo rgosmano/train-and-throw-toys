@@ -1,6 +1,6 @@
 # Codex job G — models for the 30 new animals (zones 6-8)
 
-Original one-line brief (Ren, 2026-11-26): "have codex make models for the new animals"
+Original one-line brief (Renat, 2026-11-26): "have codex make models for the new animals"
 
 Game: **Train & Throw Toys for Animals** (Roblox). Three zones were added on 2026-11-26; their 30 animals use crude
 part-built fallback rigs in game until these models exist. The world is now a pixel/voxel style (checkered dirt

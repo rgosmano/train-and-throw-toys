@@ -40,9 +40,13 @@ Studio-only test hooks: `workspace:SetAttribute("Debug", "cash 1e6" | "power 500
 ## Art pipeline
 Codex writes prompts → concept sheets → headless Blender GLBs (rig contract in `prompts/codex-job-A-animals.md`),
 bakes colours to textures (job C). `upload_assets.py` uploads to Roblox (ledger prevents duplicates; uploads need
-Ren's OK), `install_assets.py` inserts each model and fixes the importer's 180° mesh turn. Gotchas are recorded in
-RenVault → `Claude/Projects/throw a football/Notes/`.
+the owner's OK), `install_assets.py` inserts each model and fixes the importer's 180° mesh turn. Gotchas are recorded in
+the author's private notes.
 
 ## Rules that hold everywhere
 Server decides money, rolls, ownership and purchases; every remote is type-checked and rate-limited. Odds are always
 visible; luck products respect `PolicyService`. No off-platform links in game. Touch targets ≥ 44 px.
+
+## Assets
+
+Binary art (Blender sources, GLB exports, concept renders, audio) is not included in this repository. docs/audio-provenance.csv records how the audio was generated.
