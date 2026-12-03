@@ -1,0 +1,7 @@
+file,tool,plan,date,prompt,license
+art/audio/footsteps/paws_*.ogg,ElevenLabs Sound Effects (eleven_text_to_sound_v3),user's ElevenLabs workspace,2026-11-23,"Small cute animal paws pattering quickly across soft grass, getting closer...",https://elevenlabs.io/terms-of-use (commercial use per paid plan - confirm plan)
+art/audio/footsteps/hooves_*.ogg,ElevenLabs Sound Effects (eleven_text_to_sound_v3),user's ElevenLabs workspace,2026-11-23,"Hooved animal trotting over dirt and grass, approaching closer...",https://elevenlabs.io/terms-of-use
+art/audio/footsteps/heavy_*.ogg,ElevenLabs Sound Effects (eleven_text_to_sound_v3),user's ElevenLabs workspace,2026-11-23,"Huge heavy animal stomping toward the listener...",https://elevenlabs.io/terms-of-use
+art/audio/footsteps/waddle_*.ogg,ElevenLabs Sound Effects (eleven_text_to_sound_v3),user's ElevenLabs workspace,2026-11-23,"Waddling bird feet slapping on snow and ice...",https://elevenlabs.io/terms-of-use
+art/audio/footsteps/wings_*.ogg,ElevenLabs Sound Effects (eleven_text_to_sound_v3),user's ElevenLabs workspace,2026-11-23,"Wings flapping as a bird or bat swoops in and lands nearby...",https://elevenlabs.io/terms-of-use
+UI sounds (click/pop/cash/whoosh/levelup/fanfare/thud/sparkle/drumroll/cheer),Roblox Creator Store public audio,free,2026-11-23,ids in src/client/Controllers/UIKit.luau,Roblox Creator Store terms
